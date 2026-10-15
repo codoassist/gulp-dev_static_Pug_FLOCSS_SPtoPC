@@ -205,7 +205,7 @@ const cleanDir = (absDir, filter) => {
 };
 const clean = (done) => {
   for (const f of walk(path.resolve(__dirname, distBase))) {
-    if (f.endsWith(".html")) { try { fs.rmSync(f); } catch (_) {} }   // HTMLはEJSから作り直します
+    if (f.endsWith(".html")) { try { fs.rmSync(f); } catch (_) {} }   // HTMLはPugから作り直します
   }
   cleanDir(path.resolve(__dirname, distPath.css), (n) => n.endsWith(".css") || n.endsWith(".css.map"));
   cleanDir(path.resolve(__dirname, distPath.js), (n) => n.endsWith(".js") || n.endsWith(".js.map"));

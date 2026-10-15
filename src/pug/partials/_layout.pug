@@ -9,17 +9,32 @@ html(lang="ja")
     //- meta情報
     title= title
     meta(name="description" content=description)
+    meta(name="keywords" content="")
     //- ogp
     meta(property="og:title" content=title)
     meta(property="og:type" content="website")
+    meta(property="og:url" content="")
+    meta(property="og:image" content="")
+    meta(property="og:site_name" content="")
     meta(property="og:description" content=description)
-    //- 公開前は検索エンジンに載せない設定（公開時にこの2行を削除します）
+
+    //- 公開前は検索エンジンに載せない設定（公開時にこの4行を削除します）
     meta(name="robots" content="noindex, nofollow")
     meta(name="googlebot" content="noindex, nofollow")
-    link(rel="icon" href="")
+    meta(name="msnbot" content="noindex, nofollow")
+    meta(name="slurp" content="noindex, nofollow")
+    //- ファビコン
+    //- ファビコンを用意したらコメントを外す
+    //- link(rel="icon" href="./images/favicon.svg")
+    //- css
     link(rel="stylesheet" href="./css/styles.min.css")
-    script(src="https://code.jquery.com/jquery-3.6.0.js")
-    script(defer src="./js/script.min.js")
+    //- Swiperを使う時はコメントを外す
+    //- link(rel="stylesheet" href="./css/swiper-bundle.min.css")
+    //- JavaScript
+    script(src="https://code.jquery.com/jquery-3.7.1.min.js" defer)
+    //- Swiperを使う時はコメントを外す
+    //- script(src="./js/swiper-bundle.min.js" defer)
+    script(src="./js/script.min.js" defer)
   body
     include ./_header
     main.l-main
